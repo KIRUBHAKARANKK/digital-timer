@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+}
+.container{
+    border:5px solid black;
+}
+.flex-item{
+    color:red;
+    font-size:18px;
+    padding:16px;
+    text-align:center;
+}
+.box-1{background-color:aqua;}
+.box-2{background-color:red;}
+.box-3{background-color:blueviolet;}
+.box-4{background-color:green;}
+.box-5{background-color:greenyellow;}
+.box-6{background-color:pink;}
+.box-7{background-color:orange;}
+.box-8{background-color:orchid;}
+.box-9{background-color:yellow;}
+       
+/*container{
+    display:flex;
+    flex-direction:row;
+    flex-wrap:nowrap;
+    flex-wrap:wrap; 
+    flex-wrap:wrap-reverse;
+    height:400px;
+    flex-direction:column;
+    flex-wrap:nowrap;
+   
+     flex-wrap:wrap;
+     flex-wrap:wrap-reverse;
+flex-flow===flex-direction+flex-wrap;
+     flex-flow:row wrap;
+     flex-wrap:wrap;
+     column-gap:20px;
+     row-gap:20px;
+     gap:40px ;
+     flex-direction:roow;
+     =====================================    |
+     ###justify-content:main axis alignment   |
+     row main axis= x direction               |
+     column main axis= y direction  
+     -------------------------------------
+     ##align items==cross axis alignment
+      row cross axis -y
+      column cross axis-x          | 
+      ========================================
+     justify-content: flex-start;
+      justify-content: flex-end;
+       justify-content: center;
+       justify-content: space-around;
+       justify-content: space-between;
+         justify-content: space-evenly;
+
+         flex-direction:column;
+         height:600px;
+         justify-content: flex-start;
+         justify-content: flex-end;
+        justify-content: center;
+        justify-content: space-around;
+         justify-content: space-evenly;
+
+}*/
+/*by default align items in the stretch position
+.container{
+    display:flex;
+    flex-direction:row;
+    height:600px;
+    align-items:stretch;
+    align-items:flex-start;
+    align-items:flex-end;
+    align-items:center;
+    align-items:baseline;
+    align-content:stretch;
+}
+.box-1{
+    font-size:50px;
+}*/
+ /*.container{
+    display:flex;
+   height:600px;
+    align-content:stretch;
+    flex-wrap:wrap;
+    align-content:flex-start;
+     .box-1{order: 4;}
+    .box-2{order: 3;}
+    .box-3{order: 2;}
+    .box-4{order: 1;}
+    
+
+    }
+}
+ flex-grow-increases the size whatever we give the vsues
+ flex-shrink-it reduces rhe size of the element
+ by default all container have the shrink property of value=1*/
+.container{
+    display:flex;
+}
+/*.box-5{
+    flex-grow:1;
+    
+}
+.box-4{
+    flex-grow:1;
+}
+.flex-item{
+    flex-grow:1;
+} */
+.flex-item{
+    flex-shrink:1;
+}
+/*flex basis helps to set the particular width to the particular element
+  flex--flex grow,flex-shrink,flex-basis(flex accepts 3 arguments like grow ,shrink,basis)*/
+.box-1{
+    flex: 2 3 300px;
+}
+
+
